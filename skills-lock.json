@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "swiftui-liquid-glass": {
+      "source": "ibragimov-oasis/oasis-languages-jp",
+      "commit": "c07a7fcde42cf50bec3d1567952b051c85ac1a00",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/skills-design/design/antigravity-swiftui-liquid-glass/SKILL.md",
+      "computedHash": "148893e118662bc6ab2a9a5031a302b0290cbb0edc7a8d7afda655d6b8e19d28"
+    }
+  }
+}
